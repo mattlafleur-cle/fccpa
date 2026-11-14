@@ -56,13 +56,13 @@ const CPATaxPlanningPage = () => {
         <meta property="og:title" content="Tax Strategy and Planning for Business Owners | Forest City CPA | Cleveland, OH" />
         <meta property="og:description" content="Quarterly tax planning, entity structure review, return preparation, and coordinated planning for business owners and investors across Northeast Ohio." />
         <meta property="og:url" content="https://forestcity.pro/cpa/tax-planning" />
-        <meta property="og:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta property="og:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="Forest City" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Tax Strategy and Planning for Business Owners | Forest City CPA | Cleveland, OH" />
         <meta name="twitter:description" content="Quarterly tax planning, entity structure review, return preparation, and coordinated planning for business owners and investors across Northeast Ohio." />
-        <meta name="twitter:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta name="twitter:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
         <script type="application/ld+json">{JSON.stringify({
           '@context': 'https://schema.org',

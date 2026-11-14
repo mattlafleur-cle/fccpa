@@ -25,7 +25,7 @@ import { trackEvent } from '@/lib/analytics.js';
 
 const BOOKING_URL = 'https://fantastical.app/mattlafleur/forest-city-cpa';
 const MATT_PHOTO =
-  'https://horizons-cdn.hostinger.com/c6c1f45b-a6a0-4e8e-989b-cbba6e4f2541/3c207db40910814d3a53ce68bc3a16f5.png';
+  '/images/matt-lafleur-cpa.webp';
 
 // ── Assessment definition ──────────────────────────────────────────────
 const STEPS = [
@@ -409,13 +409,13 @@ const FinancialVisibilityCheckPage = () => {
         <meta property="og:title" content="Financial Visibility Health Check | Forest City CPA | Cleveland, OH" />
         <meta property="og:description" content="A free ten-question self-assessment of your financial visibility across reporting, cash, systems, controls, and decisions. Three minutes, no email required to see your score." />
         <meta property="og:url" content="https://forestcity.pro/cpa/financial-visibility-check" />
-        <meta property="og:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta property="og:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="Forest City" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Financial Visibility Health Check | Forest City CPA | Cleveland, OH" />
         <meta name="twitter:description" content="A free ten-question self-assessment of your financial visibility. Three minutes, no email required to see your score." />
-        <meta name="twitter:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta name="twitter:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
       </Helmet>
 
       <Header transparent={true} />

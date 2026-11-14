@@ -165,12 +165,12 @@ const ForestCityCPAPage = () => {
         />
         <meta property="og:url" content="https://forestcity.pro/cpa" />
         <meta property="og:type" content="website" />
-        <meta property="og:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta property="og:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
         <meta property="og:site_name" content="Forest City" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Cleveland CPA & Accounting Firm | Forest City CPA" />
         <meta name="twitter:description" content="Forest City CPA provides accounting, tax planning, nonprofit finance, and advisory services to businesses and organizations in Cleveland and Northeast Ohio." />
-        <meta name="twitter:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta name="twitter:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
       </Helmet>
 
@@ -417,7 +417,7 @@ const ForestCityCPAPage = () => {
             <div className="lg:w-1/2">
               <div className="aspect-[4/5] w-full bg-[#0F1820] relative overflow-hidden">
                 <img
-                  src="https://horizons-cdn.hostinger.com/c6c1f45b-a6a0-4e8e-989b-cbba6e4f2541/3c207db40910814d3a53ce68bc3a16f5.png"
+                  src="/images/matt-lafleur-cpa.webp"
                   alt="Matt LaFleur, CPA"
                   className="absolute inset-0 w-full h-full object-cover object-center"
                 />

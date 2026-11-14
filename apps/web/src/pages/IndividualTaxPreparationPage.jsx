@@ -150,12 +150,12 @@ const IndividualTaxPreparationPage = () => {
         />
         <meta property="og:url" content="https://forestcity.pro/individual-tax-preparation" />
         <meta property="og:type" content="website" />
-        <meta property="og:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta property="og:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
         <meta property="og:site_name" content="Forest City" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Individual Tax Preparation in Northeast Ohio | Forest City CPA" />
         <meta name="twitter:description" content="Personal tax preparation for individuals, families, and retirees in Northeast Ohio. Get help with federal and Ohio returns from Forest City CPA." />
-        <meta name="twitter:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta name="twitter:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
         <script type="application/ld+json">{JSON.stringify(faqStructuredData)}</script>
         <script type="application/ld+json">{JSON.stringify({

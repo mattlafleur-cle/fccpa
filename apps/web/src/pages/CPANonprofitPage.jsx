@@ -64,13 +64,13 @@ const CPANonprofitPage = () => {
         <meta property="og:title" content="Church and Nonprofit Accounting | Forest City CPA | Cleveland, OH" />
         <meta property="og:description" content="Accounting, fund tracking, clergy payroll, Form 990 preparation, internal controls, and outsourced finance leadership for churches, ministries, and nonprofit organizations in Northeast Ohio." />
         <meta property="og:url" content="https://forestcity.pro/cpa/nonprofit" />
-        <meta property="og:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta property="og:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="Forest City" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Church and Nonprofit Accounting | Forest City CPA | Cleveland, OH" />
         <meta name="twitter:description" content="Accounting, fund tracking, clergy payroll, Form 990 preparation, internal controls, and outsourced finance leadership for churches, ministries, and nonprofit organizations." />
-        <meta name="twitter:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta name="twitter:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
         <script type="application/ld+json">{JSON.stringify({
           '@context': 'https://schema.org',

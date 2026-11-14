@@ -224,13 +224,13 @@ const ReviewServicesPage = () => {
         <meta property="og:title" content="Reviewed Financial Statements | Forest City CPA Ohio" />
         <meta property="og:description" content="Independent CPA financial statement reviews for lenders and stakeholders. Limited assurance for Cleveland, Northeast Ohio, Ohio, and Midwest clients." />
         <meta property="og:url" content="https://forestcity.pro/cpa/review-services" />
-        <meta property="og:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta property="og:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="Forest City" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Reviewed Financial Statements | Forest City CPA Ohio" />
         <meta name="twitter:description" content="Independent CPA financial statement reviews for lenders and stakeholders. Limited assurance for Cleveland, Northeast Ohio, Ohio, and Midwest clients." />
-        <meta name="twitter:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta name="twitter:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>

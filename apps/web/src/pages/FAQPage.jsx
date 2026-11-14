@@ -48,13 +48,13 @@ const FAQPage = () => {
         <meta property="og:title" content="FAQ | Forest City CPA, AI & Consulting" />
         <meta property="og:description" content="Answers to common questions about Forest City's CPA, tax, accounting, AI, and consulting practices." />
         <meta property="og:url" content="https://forestcity.pro/faq" />
-        <meta property="og:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta property="og:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="Forest City" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="FAQ | Forest City CPA, AI & Consulting" />
         <meta name="twitter:description" content="Answers to common questions about Forest City's CPA, tax, accounting, AI, and consulting practices." />
-        <meta name="twitter:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta name="twitter:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
         <script type="application/ld+json">{JSON.stringify({
           '@context': 'https://schema.org',
           '@type': 'FAQPage',

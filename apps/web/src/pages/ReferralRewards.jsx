@@ -63,13 +63,13 @@ const ReferralRewards = () => {
         <meta property="og:title" content="Referral Rewards | Forest City CPA" />
         <meta property="og:description" content="Refer a Cleveland business owner who is probably overpaying. If they become a client, you choose a reward — Guardians suite night, flight credit, or planning discount." />
         <meta property="og:url" content="https://forestcity.pro/cpa/referral-rewards" />
-        <meta property="og:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta property="og:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="Forest City" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Referral Rewards | Forest City CPA" />
         <meta name="twitter:description" content="Refer a Cleveland business owner who is probably overpaying. If they become a client, you choose a reward." />
-        <meta name="twitter:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta name="twitter:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
       </Helmet>
 
       <Header />

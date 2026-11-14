@@ -10,9 +10,9 @@ import {
 import Header from '../components/Header.jsx';
 import Footer from '../components/Footer.jsx';
 
-const HERO_IMG = 'https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png';
-const FOREST_IMG = 'https://images.hostinger.com/91e13a6c-5ffa-4b27-bb44-e0571a04ced5.png';
-const BOARDROOM_IMG = 'https://images.hostinger.com/0d6a540f-0f6d-40fe-905e-ee44ae3ed210.png';
+const HERO_IMG = '/images/cleveland-skyline-dusk.webp';
+const FOREST_IMG = '/images/ohio-forest-dawn.webp';
+const BOARDROOM_IMG = '/images/cleveland-boardroom-night.webp';
 
 const audiences = [
   {
@@ -271,12 +271,12 @@ const ForestCityCPANonprofitPage = () => {
         />
         <meta property="og:url" content="https://forestcity.pro/cpa/nonprofit-religious-organizations" />
         <meta property="og:type" content="website" />
-        <meta property="og:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta property="og:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
         <meta property="og:site_name" content="Forest City" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Nonprofit & Religious Organization Accounting — Forest City CPA" />
         <meta name="twitter:description" content="Outsourced accounting, bookkeeping, financial reporting, fractional CFO services, tax compliance, audit preparation, internal controls, and advisory support for nonprofit organizations, churches, synagogues, and faith-based organizations." />
-        <meta name="twitter:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta name="twitter:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
       </Helmet>
 

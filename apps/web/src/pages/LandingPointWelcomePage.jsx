@@ -11,7 +11,7 @@ import Footer from '../components/Footer.jsx';
 import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from '@/components/ui/accordion';
 
 const BOOKING_URL = 'https://fantastical.app/mattlafleur/forest-city-cpa';
-const MATT_HEADSHOT = 'https://horizons-cdn.hostinger.com/c6c1f45b-a6a0-4e8e-989b-cbba6e4f2541/3c207db40910814d3a53ce68bc3a16f5.png';
+const MATT_HEADSHOT = '/images/matt-lafleur-cpa.webp';
 
 const nextSteps = [
   {

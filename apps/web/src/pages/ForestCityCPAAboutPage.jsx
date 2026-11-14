@@ -9,8 +9,8 @@ import {
 import Header from '../components/Header.jsx';
 import Footer from '../components/Footer.jsx';
 
-const HERO_IMG = 'https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png';
-const BOARDROOM_IMG = 'https://images.hostinger.com/0d6a540f-0f6d-40fe-905e-ee44ae3ed210.png';
+const HERO_IMG = '/images/cleveland-skyline-dusk.webp';
+const BOARDROOM_IMG = '/images/cleveland-boardroom-night.webp';
 
 const credentials = [
   {
@@ -129,12 +129,12 @@ const ForestCityCPAAboutPage = () => {
         />
         <meta property="og:url" content="https://forestcity.pro/cpa/about" />
         <meta property="og:type" content="website" />
-        <meta property="og:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta property="og:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
         <meta property="og:site_name" content="Forest City" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="About Forest City CPA & Matt LaFleur, CPA — Cleveland, Ohio" />
         <meta name="twitter:description" content="Matt LaFleur, CPA — actively licensed in Ohio and California with 14+ years of experience serving businesses, nonprofits, churches, synagogues, and individuals." />
-        <meta name="twitter:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta name="twitter:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
       </Helmet>
 

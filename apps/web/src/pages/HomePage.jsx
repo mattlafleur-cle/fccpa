@@ -50,13 +50,13 @@ const HomePage = () => {
         <meta property="og:title" content="Forest City | Cleveland CPA, Tax Preparation, AI & Consulting" />
         <meta property="og:description" content="Forest City helps Cleveland and Northeast Ohio organizations build something that lasts through CPA services, tax preparation, bookkeeping, AI implementation, and strategic consulting." />
         <meta property="og:url" content="https://forestcity.pro/" />
-        <meta property="og:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta property="og:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="Forest City" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Forest City | Cleveland CPA, Tax Preparation, AI & Consulting" />
         <meta name="twitter:description" content="Forest City helps Cleveland and Northeast Ohio organizations build something that lasts through CPA services, tax preparation, bookkeeping, AI implementation, and strategic consulting." />
-        <meta name="twitter:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta name="twitter:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
         <script type="application/ld+json">{JSON.stringify({
           '@context': 'https://schema.org',
           '@type': 'Organization',

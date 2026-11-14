@@ -1,4 +1,4 @@
-# Migration status (as of November 13, 2026)
+# Migration status (as of November 14, 2026)
 
 Goal: move forestcity.pro (and the forestcitycpa.com redirect) off Hostinger Horizons to free Cloudflare Pages hosting.
 
@@ -6,15 +6,16 @@ Goal: move forestcity.pro (and the forestcitycpa.com redirect) off Hostinger Hor
 - Site converted from the Horizons export; builds and all pages render (`apps/web`).
 - Forms email hello@forestcity.pro via `apps/web/functions/api/submit.js` (Resend). Referral form fixed; scorecard requests now notify Forest City.
 - Broken Fantastical iframe and dead Privacy/Terms links fixed.
+- The 4 Hostinger-hosted images (incl. headshot) now live in `apps/web/public/images`; no Hostinger image URLs remain.
+- forestcity.pro: registered to 2028-06-28, auto-renew on; nameservers apollo/athena.dns-parking.com (Hostinger); DNS records reviewed (only `@` ALIAS and `www` CNAME point at Horizons; keep Google MX/SPF/DKIM/DMARC, Google and Box verification, `records` (Vercel) and `portal` (Fly.io) as DNS-only).
 - Sitemap submitted to Bing (live Horizons sitemap); new sitemap drops /admin/login and /landing-point-welcome.
 
 ## Next, in order (owner: Matt unless noted)
-1. hPanel: check renewal dates, auto-renew and renewal prices for forestcity.pro and forestcitycpa.com.
-2. Screenshot DNS records for both domains (hPanel > Domains > DNS / Nameservers); Claude marks the Google Workspace records to keep.
-3. Save the 4 Hostinger-hosted images (URLs in `content/INVENTORY.md`), including the headshot; add to repo.
-4. Create free Cloudflare and Resend accounts.
-5. Move nameservers to Cloudflare, connect repo to Cloudflare Pages (settings in README), test preview and all four forms.
-6. Point domains at the new site, add forestcitycpa.com -> forestcity.pro/cpa 301 redirect, turn on Crawler Hints. Cancel Horizons one week later.
+1. Resend: sign up, add domain `send.forestcity.pro`, send Claude the DNS records it shows; then add them in Hostinger DNS.
+2. Cloudflare: create account, create Pages project from this repo (settings in README), add RESEND_API_KEY and MAIL_FROM, test the .pages.dev preview and all four forms.
+3. Before cutover: forestcitycpa.com records and Redirects tab; DNSSEC status for both domains (off required).
+4. Cutover: add both domains to Cloudflare, check imported records (set `records` and `portal` to DNS only), switch nameservers at Hostinger, attach forestcity.pro and www to Pages, add forestcitycpa.com -> forestcity.pro/cpa 301 redirect, turn on Crawler Hints.
+5. Cancel Horizons one week after cutover.
 
 ## Optional (Claude, no input needed)
 - Prerender pages so search engines get full HTML without running JavaScript.

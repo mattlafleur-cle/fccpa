@@ -33,13 +33,13 @@ const TaxStrategyDiagnosis = () => {
         <meta property="og:title" content="Free Tax Strategy Diagnosis | Forest City CPA Cleveland" />
         <meta property="og:description" content="Find out if you are overpaying by 30-50% in 30 minutes. Free tax strategy diagnosis for Cleveland business owners." />
         <meta property="og:url" content="https://forestcity.pro/cpa/tax-strategy-diagnosis" />
-        <meta property="og:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta property="og:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="Forest City" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Free Tax Strategy Diagnosis | Forest City CPA Cleveland" />
         <meta name="twitter:description" content="Find out if you are overpaying by 30-50% in 30 minutes. Free tax strategy diagnosis for Cleveland business owners." />
-        <meta name="twitter:image" content="https://images.hostinger.com/bfbcf0d3-e93d-4653-8768-ac03ef471e80.png" />
+        <meta name="twitter:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
       </Helmet>
 
       <Header />
