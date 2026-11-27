@@ -14,8 +14,9 @@ Goal: move forestcity.pro (and the forestcitycpa.com redirect) off Hostinger Hor
 1. Resend: sign up, add domain `send.forestcity.pro`, send Claude the DNS records it shows; then add them in Hostinger DNS.
 2. Cloudflare: create account, create Pages project from this repo (settings in README), add RESEND_API_KEY and MAIL_FROM, test the .pages.dev preview and all four forms.
 3. Before cutover: forestcitycpa.com records and Redirects tab; DNSSEC status for both domains (off required).
-4. Cutover: add both domains to Cloudflare, check imported records (set `records` and `portal` to DNS only), switch nameservers at Hostinger, attach forestcity.pro and www to Pages, add forestcitycpa.com -> forestcity.pro/cpa 301 redirect, turn on Crawler Hints.
-5. Cancel Horizons one week after cutover.
+4. Before cutover: get the latest Horizons code export from Matt (Horizons/AI Builder has no GitHub sync; a weekly Monday reminder to export manually is scheduled) and merge any Horizons changes made since the November 4 export into `apps/web`.
+5. Cutover: add both domains to Cloudflare, check imported records (set `records` and `portal` to DNS only), switch nameservers at Hostinger, attach forestcity.pro and www to Pages, add forestcitycpa.com -> forestcity.pro/cpa 301 redirect, turn on Crawler Hints.
+6. Cancel Horizons one week after cutover.
 
 ## Optional (Claude, no input needed)
 - Prerender pages so search engines get full HTML without running JavaScript.
