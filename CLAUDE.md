@@ -8,6 +8,7 @@ Static rebuild of forestcity.pro (Forest City AI, CPA and Consulting), moved off
 - **Never commit client files.** Client work goes in `deliverables/`, which is excluded from git via `.git/info/exclude`. Do not add client names, financials or documents to this repo.
 - **Do not change site copy, claims, prices or credentials** (licenses, RamseyTrusted, referral rewards, service descriptions) without Matt's approval. Do not add promises such as response times.
 - No em dashes in any text written for Matt or the site.
+- Always respond to Matt in as succinct terms as possible.
 
 ## How the site is built and hosted
 
