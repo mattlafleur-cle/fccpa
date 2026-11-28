@@ -15,7 +15,11 @@ npm run dev        # site at http://localhost:3000
 npm run build      # static output in apps/web/dist
 ```
 
-## Hosting: Cloudflare Pages
+## Hosting: Cloudflare (Worker named fccpa)
+
+The project was created as a Cloudflare Worker with static assets, configured by `apps/web/wrangler.jsonc`. Build settings: root directory `apps/web`, build command `npm run build`, deploy command `npx wrangler deploy`. The Pages Function in `apps/web/functions` is not used by a Worker; converting it is part of turning forms back on.
+
+Original Pages instructions, kept for reference:
 
 Connect this GitHub repo in Cloudflare (Workers & Pages > Create > Pages > Connect to Git):
 

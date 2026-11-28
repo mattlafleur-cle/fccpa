@@ -1,0 +1,11 @@
+// Cloudflare Workers deployment config (static site).
+// The project in Cloudflare is a Worker named "fccpa" built from this folder.
+{
+  "name": "fccpa",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    // Serve index.html for app routes like /cpa/about; the app shows its own 404.
+    "not_found_handling": "single-page-application"
+  }
+}
