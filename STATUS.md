@@ -10,6 +10,8 @@ Goal: move forestcity.pro (and the forestcitycpa.com redirect) off Hostinger Hor
 - forestcity.pro: registered to 2028-06-28, auto-renew on; nameservers apollo/athena.dns-parking.com (Hostinger); DNS records reviewed (only `@` ALIAS and `www` CNAME point at Horizons; keep Google MX/SPF/DKIM/DMARC, Google and Box verification, `records` (Vercel) and `portal` (Fly.io) as DNS-only).
 - Sitemap submitted to Bing (live Horizons sitemap); new sitemap drops /admin/login and /landing-point-welcome.
 
+- Launch simplified (November 28): forms switched off; email and booking buttons shown instead. Resend moved to after launch.
+
 ## Next, in order (owner: Matt unless noted)
 1. Resend: sign up, add domain `send.forestcity.pro`, send Claude the DNS records it shows; then add them in Hostinger DNS.
 2. Cloudflare: create account, create Pages project from this repo (settings in README), add RESEND_API_KEY and MAIL_FROM, test the .pages.dev preview and all four forms.

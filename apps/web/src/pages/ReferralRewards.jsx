@@ -3,6 +3,8 @@ import { Helmet } from 'react-helmet';
 import Header from '../components/Header.jsx';
 import Footer from '../components/Footer.jsx';
 import FooterCTA from '../components/FooterCTA.jsx';
+import { FORMS_ENABLED } from '@/lib/siteConfig.js';
+import FormFallback from '@/components/FormFallback.jsx';
 import { submitForm } from '@/lib/submitForm.js';
 
 const BOOKING_URL = 'https://fantastical.app/mattlafleur/forest-city-cpa';
@@ -140,7 +142,8 @@ const ReferralRewards = () => {
                 <p className="text-lg font-medium text-[#0F1820]">Thanks – we will reach out in 24h</p>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="grid gap-4">
+              FORMS_ENABLED ? (
+<form onSubmit={handleSubmit} className="grid gap-4">
                 <div className="grid grid-cols-2 gap-4">
                   <div>
                     <label className="block text-xs font-medium text-[#0F1820]/70 mb-1.5">Your Name *</label>
@@ -219,6 +222,9 @@ const ReferralRewards = () => {
                   Reward issued after first paid engagement.
                 </p>
               </form>
+) : (
+<FormFallback title="Send a referral" intro="Email us your name and your referral's name, business and email, and a line on why they might be a fit." subject="Referral" bodyHint={"Your name:\nYour email:\nReferral name:\nReferral business:\nReferral email:\nWhy they might be a fit:\n"} />
+)
             )}
             <div className="mt-6 pt-6 border-t border-black/10 text-center">
               <a

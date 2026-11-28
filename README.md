@@ -30,13 +30,16 @@ Environment variables (Settings > Variables and Secrets, Production):
 
 | Name | Value |
 |---|---|
-| `RESEND_API_KEY` | API key from resend.com (mark as Secret) |
+| `RESEND_API_KEY` (only when forms are turned on) | API key from resend.com (mark as Secret) |
 | `MAIL_FROM` | `Forest City <forms@send.forestcity.pro>` (must be on a domain verified in Resend) |
 | `NOTIFY_TO` | optional, comma-separated; defaults to `hello@forestcity.pro` |
 
 Any unknown path falls back to the app, which shows its own 404 page. Redirects live in `apps/web/public/_redirects`.
 
 ## Forms
+
+At launch the forms are switched off (`FORMS_ENABLED = false` in `apps/web/src/lib/siteConfig.js`): each form shows email and booking buttons instead, so Resend is not needed to go live. To turn forms on, verify Resend, set the two variables above, then set `FORMS_ENABLED = true`.
+
 
 All forms POST JSON to `/api/submit`. Nothing is stored; each submission is emailed.
 

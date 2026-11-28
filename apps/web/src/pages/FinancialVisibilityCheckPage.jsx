@@ -21,6 +21,8 @@ import {
 import Header from '../components/Header.jsx';
 import Footer from '../components/Footer.jsx';
 import { submitForm } from '@/lib/submitForm.js';
+import { FORMS_ENABLED } from '@/lib/siteConfig.js';
+import FormFallback from '@/components/FormFallback.jsx';
 import { trackEvent } from '@/lib/analytics.js';
 
 const BOOKING_URL = 'https://fantastical.app/mattlafleur/forest-city-cpa';
@@ -823,6 +825,7 @@ function ResultsView({
       </div>
 
       {/* Email capture */}
+      {FORMS_ENABLED ? (
       <div className="bg-white border border-[#E5E0D6] p-6 sm:p-8 mb-8">
         {emailStatus !== 'success' ? (
           <form onSubmit={onEmailSubmit}>
@@ -924,6 +927,16 @@ function ResultsView({
           </div>
         )}
       </div>
+      ) : (
+      <div className="bg-white border border-[#E5E0D6] p-6 sm:p-8 mb-8">
+        <FormFallback
+          title="Review your results with Matt"
+          intro="Want to talk through your score and next steps? Email us or book a free conversation."
+          subject={`Financial Visibility Check results (${totalScore}/10)`}
+          bodyHint={`My Financial Visibility Check score was ${totalScore}/10 (${label}).\n\nOrganization:\nMain concern:\n`}
+        />
+      </div>
+      )}
 
       {/* Retake */}
       <div className="text-center">

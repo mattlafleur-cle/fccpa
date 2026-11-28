@@ -6,6 +6,8 @@ import { FileCheck, CheckCircle2, ArrowRight, Loader2 } from 'lucide-react';
 import { toast, Toaster } from 'sonner';
 import Header from '../components/Header.jsx';
 import Footer from '../components/Footer.jsx';
+import { FORMS_ENABLED } from '@/lib/siteConfig.js';
+import FormFallback from '@/components/FormFallback.jsx';
 import FooterCTA from '../components/FooterCTA.jsx';
 import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from '@/components/ui/accordion';
 import { submitForm } from '@/lib/submitForm.js';
@@ -480,7 +482,8 @@ const ReviewServicesPage = () => {
             </div>
 
             <div className="bg-white p-8 md:p-10 shadow-lg border border-border/40">
-              <form onSubmit={handleSubmit} className="space-y-6">
+              {FORMS_ENABLED ? (
+<form onSubmit={handleSubmit} className="space-y-6">
                 <div>
                   <label htmlFor="fullName" className="block text-sm font-medium text-[#0F1820] mb-2">
                     Full name
@@ -623,6 +626,9 @@ const ReviewServicesPage = () => {
                   )}
                 </button>
               </form>
+) : (
+<FormFallback title="Request a financial statement review" intro="Email us the details below, or book a call to talk it through." subject="Financial statement review inquiry" bodyHint={"Name:\nOrganization:\nOrganization type (Business, Nonprofit or ministry, Other):\nWho asked for the review:\nDeadline, if any:\n\nAnything we should know:\n"} />
+)}
             </div>
           </div>
         </div>

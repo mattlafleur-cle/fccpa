@@ -6,6 +6,8 @@ import { Loader2 } from 'lucide-react';
 import Header from '../components/Header.jsx';
 import Footer from '../components/Footer.jsx';
 import SectionHeading from '../components/SectionHeading.jsx';
+import { FORMS_ENABLED } from '@/lib/siteConfig.js';
+import FormFallback from '@/components/FormFallback.jsx';
 import { submitForm } from '@/lib/submitForm.js';
 const ContactPage = () => {
   const location = useLocation();
@@ -123,7 +125,8 @@ const ContactPage = () => {
             </div>
 
             <div className="bg-white p-8 md:p-10 shadow-lg border border-border/40 rounded-sm">
-              <form onSubmit={handleSubmit} className="space-y-6">
+              {FORMS_ENABLED ? (
+<form onSubmit={handleSubmit} className="space-y-6">
                 <div>
                   <label htmlFor="fullName" className="block text-sm font-medium text-[#0F1820] mb-2">
                     Full Name
@@ -172,6 +175,9 @@ const ContactPage = () => {
                     </> : 'Submit Inquiry'}
                 </button>
               </form>
+) : (
+<FormFallback title="Start a conversation" intro="Email us with a few lines about your organization and what you need, or book a time directly." subject="Inquiry from forestcity.pro" bodyHint={"Name:\nOrganization:\nPhone:\nArea (AI, CPA, Consulting, Other):\n\nHow can we help?\n"} />
+)}
             </div>
             
           </div>
