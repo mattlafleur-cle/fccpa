@@ -1,4 +1,4 @@
-# Migration status (as of November 14, 2026)
+# Migration status (as of November 28, 2026)
 
 Goal: move forestcity.pro (and the forestcitycpa.com redirect) off Hostinger Horizons to free Cloudflare Pages hosting.
 
@@ -12,7 +12,16 @@ Goal: move forestcity.pro (and the forestcitycpa.com redirect) off Hostinger Hor
 
 - Launch simplified (November 28): forms switched off; email and booking buttons shown instead. Resend moved to after launch.
 
-## Next, in order (owner: Matt unless noted)
+- Cutover done for forestcity.pro (November 28): DNS on Cloudflare, domain and www attached to the fccpa Worker, email tested OK. forestcitycpa.com added to Cloudflare with a 301 redirect rule to https://forestcity.pro/cpa; nameserver change pending activation.
+
+## Remaining
+
+1. Confirm forestcitycpa.com is Active and redirects; certificate OK.
+2. Turn on Crawler Hints (Caching > Configuration) for forestcity.pro.
+3. Cancel Horizons about a week after cutover; then delete the weekly Horizons export reminder.
+4. Later: Resend and forms (see CLAUDE.md).
+
+## Earlier plan (superseded) (owner: Matt unless noted)
 1. Resend: sign up, add domain `send.forestcity.pro`, send Claude the DNS records it shows; then add them in Hostinger DNS.
 2. Cloudflare: create account, create Pages project from this repo (settings in README), add RESEND_API_KEY and MAIL_FROM, test the .pages.dev preview and all four forms.
 3. Before cutover: forestcitycpa.com records and Redirects tab; DNSSEC status for both domains (off required).
