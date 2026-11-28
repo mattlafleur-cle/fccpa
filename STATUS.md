@@ -17,8 +17,8 @@ Goal: move forestcity.pro (and the forestcitycpa.com redirect) off Hostinger Hor
 ## Remaining
 
 1. Done Nov 28: forestcitycpa.com and www redirect to forestcity.pro/cpa with a valid certificate.
-2. Turn on Crawler Hints (Caching > Configuration) for forestcity.pro.
-3. Cancel Horizons about a week after cutover; then delete the weekly Horizons export reminder.
+2. Done: Crawler Hints on.
+3. Done: Horizons being cancelled; final export saved to Box; weekly export reminder deleted.
 4. Later: Resend and forms (see CLAUDE.md).
 
 ## Earlier plan (superseded) (owner: Matt unless noted)
