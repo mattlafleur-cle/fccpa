@@ -414,8 +414,8 @@ const ForestCityCPAPage = () => {
               </a>
             </div>
 
-            <div className="lg:w-1/2">
-              <div className="aspect-[4/5] w-full bg-[#0F1820] relative overflow-hidden">
+            <div className="w-full lg:w-1/2">
+              <div className="aspect-square w-full max-w-sm mx-auto lg:mr-0 bg-[#0F1820] relative overflow-hidden">
                 <img
                   src="/images/matt-lafleur-cpa.webp"
                   alt="Matt LaFleur, CPA"
