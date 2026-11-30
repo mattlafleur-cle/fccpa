@@ -221,7 +221,7 @@ const LandingPointWelcomePage = () => {
                 transition={{ duration: 0.6 }}
                 className="w-full lg:w-1/2"
               >
-                <div className="aspect-square w-full max-w-sm mx-auto lg:mr-0 bg-[#0F1820] relative overflow-hidden">
+                <div className="aspect-square w-full max-w-sm mx-auto lg:mr-0 bg-[#0F1820] relative overflow-hidden rounded-xl">
                   <img
                     src={MATT_HEADSHOT}
                     alt="Matt LaFleur, CPA"
