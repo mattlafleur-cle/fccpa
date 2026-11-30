@@ -118,7 +118,7 @@ const ReferralRewards = () => {
                 ))}
               </ul>
             </div>
-            <p className="text-[10px] text-[#0F1820]/40 leading-relaxed">
+            <p className="text-xs text-[#0F1820]/60 leading-relaxed">
               Ohio business owners only. One reward per closed referral. $250K+ revenue qualification.
             </p>
           </div>
@@ -218,7 +218,7 @@ const ReferralRewards = () => {
                 >
                   {sending ? 'Sending…' : 'Submit Referral →'}
                 </button>
-                <p className="text-[10px] text-[#0F1820]/40 text-center">
+                <p className="text-xs text-[#0F1820]/60 text-center">
                   Reward issued after first paid engagement.
                 </p>
               </form>

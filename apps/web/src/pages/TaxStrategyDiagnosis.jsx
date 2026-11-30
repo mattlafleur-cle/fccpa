@@ -115,7 +115,7 @@ const TaxStrategyDiagnosis = () => {
                       Choose a Time →
                     </span>
                   </a>
-                  <p className="text-[10px] opacity-40 mt-3">
+                  <p className="text-xs opacity-60 mt-3">
                     If it does not make sense to work together, we will tell you. No pitch.
                   </p>
                 </div>
