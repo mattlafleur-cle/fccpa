@@ -121,7 +121,7 @@ const faqs = [
   },
   {
     q: 'How do we get started?',
-    a: 'Book a Clarity Call or send the short inquiry form on this page. Thirty minutes, no cost, no pitch. If we are not the right fit, we will say so.',
+    a: 'Book a Clarity Call or send the short inquiry form on this page. Twenty minutes, no cost, no pitch. If we are not the right fit, we will say so.',
   },
 ];
 
@@ -454,7 +454,7 @@ const ReviewServicesPage = () => {
       </section>
 
       {/* CLOSING CTA BAND */}
-      <FooterCTA description="Thirty minutes, no cost, no pitch. Bring the lender letter or board request if you have it. If we are not the right fit, we will say so." />
+      <FooterCTA description="Twenty minutes, no cost, no pitch. Bring the lender letter or board request if you have it. If we are not the right fit, we will say so." />
 
       {/* INQUIRY FORM */}
       <section id="inquiry" className="section-spacing !pt-14 !pb-14 md:!pt-16 md:!pb-16 bg-[#FAFAFA] scroll-mt-24">

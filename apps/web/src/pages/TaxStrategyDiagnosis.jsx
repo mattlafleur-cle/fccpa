@@ -27,18 +27,18 @@ const TaxStrategyDiagnosis = () => {
         <title>Free Tax Strategy Diagnosis | Forest City CPA Cleveland</title>
         <meta
           name="description"
-          content="Find out if you are overpaying by 30-50% in 30 minutes. Free tax strategy diagnosis for Cleveland business owners — review entity structure, scan prior returns, and identify immediate tax-saving moves."
+          content="Find out if you are overpaying by 30-50% in 20 minutes. Free tax strategy diagnosis for Cleveland business owners — review entity structure, scan prior returns, and identify immediate tax-saving moves."
         />
         <link rel="canonical" href="https://forestcity.pro/cpa/tax-strategy-diagnosis" />
         <meta property="og:title" content="Free Tax Strategy Diagnosis | Forest City CPA Cleveland" />
-        <meta property="og:description" content="Find out if you are overpaying by 30-50% in 30 minutes. Free tax strategy diagnosis for Cleveland business owners." />
+        <meta property="og:description" content="Find out if you are overpaying by 30-50% in 20 minutes. Free tax strategy diagnosis for Cleveland business owners." />
         <meta property="og:url" content="https://forestcity.pro/cpa/tax-strategy-diagnosis" />
         <meta property="og:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="Forest City" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Free Tax Strategy Diagnosis | Forest City CPA Cleveland" />
-        <meta name="twitter:description" content="Find out if you are overpaying by 30-50% in 30 minutes. Free tax strategy diagnosis for Cleveland business owners." />
+        <meta name="twitter:description" content="Find out if you are overpaying by 30-50% in 20 minutes. Free tax strategy diagnosis for Cleveland business owners." />
         <meta name="twitter:image" content="https://forestcity.pro/images/cleveland-skyline-dusk.jpg" />
       </Helmet>
 
@@ -49,13 +49,13 @@ const TaxStrategyDiagnosis = () => {
           {/* Left column */}
           <div>
             <span className="inline-block text-xs font-semibold tracking-[0.18em] uppercase text-[#477956] mb-5">
-              Free 30-Minute Diagnosis
+              Free 20-Minute Diagnosis
             </span>
             <h1 className="serif-heading text-4xl md:text-5xl text-[#0F1820] mb-4 leading-tight">
               Free Tax Strategy Diagnosis
             </h1>
             <h2 className="text-lg md:text-xl text-[#0F1820]/70 mb-6 font-light leading-relaxed">
-              Find out if you are overpaying by 30-50% in 30 minutes
+              Find out if you are overpaying by 30-50% in 20 minutes
             </h2>
             <p className="text-sm text-muted-foreground leading-relaxed mb-8">
               Most business owners we talk to are overpaying. Not because their CPA is bad, but because
@@ -105,7 +105,7 @@ const TaxStrategyDiagnosis = () => {
                 <span className="block text-[10px] tracking-[0.18em] uppercase opacity-70 mb-2">
                   Book Your Diagnosis
                 </span>
-                <p className="text-lg font-medium mb-1">Choose a time — 30 minutes</p>
+                <p className="text-lg font-medium mb-1">Choose a time: 20 minutes</p>
                 <p className="text-[11px] opacity-50">Pick a time on Matt's calendar • Instant confirmation</p>
               </div>
               <div className="p-2">

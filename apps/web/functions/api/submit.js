@@ -222,7 +222,7 @@ function scorecardEmail(d) {
     '<div style="padding:24px 24px 32px 24px;background:#ffffff;text-align:center;">' +
     '<p style="margin:0 0 16px 0;font-size:15px;line-height:1.5;color:#0F1820;">Want to talk through your results with a CPA?</p>' +
     '<a href="' + BOOKING_URL + '" style="display:inline-block;background:#477956;color:#ffffff;text-decoration:none;font-weight:600;font-size:15px;padding:14px 30px;border-radius:3px;">Review my results with Matt</a>' +
-    '<p style="margin:14px 0 0 0;font-size:13px;color:#999;">A free 15-minute conversation with Matt LaFleur, CPA.</p>' +
+    '<p style="margin:14px 0 0 0;font-size:13px;color:#999;">A free 20-minute conversation with Matt LaFleur, CPA.</p>' +
     '</div>' +
     '<div style="padding:22px 24px;background:#0F1820;color:#b9c2c9;font-size:12px;line-height:1.6;text-align:center;">' +
     '<p style="margin:0 0 10px 0;">This scorecard is a brief self-assessment based on your answers. It is not a review of your books or a comprehensive evaluation of financial health.</p>' +
@@ -255,7 +255,7 @@ function scorecardEmail(d) {
     '',
     'Review my results with Matt:',
     BOOKING_URL,
-    'A free 15-minute conversation with Matt LaFleur, CPA.',
+    'A free 20-minute conversation with Matt LaFleur, CPA.',
     '',
     'This scorecard is a brief self-assessment based on your answers. It is not a review of your books or a comprehensive evaluation of financial health.',
     '',

@@ -162,7 +162,7 @@ const CPANonprofitPage = () => {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="serif-heading text-3xl md:text-4xl text-white mb-6 text-balance">A free 990 and payroll risk check</h2>
           <p className="text-lg text-white/80 leading-relaxed max-w-2xl mx-auto mb-10">
-            Thirty minutes with a CPA who does this work. We will look at how ministers are paid, how housing allowance is designated, and how restricted funds are tracked, and tell you what needs attention. No pitch.
+            Twenty minutes with a CPA who does this work. We will look at how ministers are paid, how housing allowance is designated, and how restricted funds are tracked, and tell you what needs attention. No pitch.
           </p>
           <a href={BOOKING_URL} target="_blank" rel="noreferrer">
             <span className="inline-block px-10 py-4 bg-[#477956] text-white font-medium text-lg hover:brightness-110 active:scale-[0.98] transition-all duration-200">

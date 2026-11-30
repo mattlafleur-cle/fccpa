@@ -75,7 +75,7 @@ const engagementSteps = [
   {
     step: '01',
     title: 'Clarity Call',
-    text: 'A 30-minute conversation to understand your situation, identify the main issue, and determine whether Forest City CPA can help.',
+    text: 'A 20-minute conversation to understand your situation, identify the main issue, and determine whether Forest City CPA can help.',
   },
   {
     step: '02',
@@ -489,7 +489,7 @@ const ForestCityCPAPage = () => {
         </div>
       </section>
 
-      <FooterCTA description="Start with a 30-minute or less conversation about where things stand, what you need, and whether Forest City CPA can help." />
+      <FooterCTA description="Start with a 20-minute or less conversation about where things stand, what you need, and whether Forest City CPA can help." />
       <Footer description="Financial clarity. Stronger systems. Better decisions. CPA, tax, accounting, and advisory support for organizations and business owners." />
     </>
   );

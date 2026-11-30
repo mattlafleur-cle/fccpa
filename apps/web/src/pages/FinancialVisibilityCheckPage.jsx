@@ -790,7 +790,7 @@ function ResultsView({
           Review my results with Matt
         </h3>
         <p className="text-white/75 leading-relaxed mb-6 max-w-xl mx-auto">
-          Book a free 15-minute conversation with Matt LaFleur, CPA. We’ll discuss your results, identify a priority, and decide whether additional support would be useful.
+          Book a free 20-minute conversation with Matt LaFleur, CPA. We’ll discuss your results, identify a priority, and decide whether additional support would be useful.
         </p>
         <a
           href={BOOKING_URL}

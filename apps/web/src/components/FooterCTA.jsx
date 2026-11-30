@@ -2,7 +2,7 @@ import React from 'react';
 
 const BOOKING_URL = 'https://cal.com/mattlafleur/20-minute-intro-clarity-call';
 
-const FooterCTA = ({ compact = false, description = 'Thirty minutes, no cost, no pitch. If we are not the right fit, we will say so.' }) => {
+const FooterCTA = ({ compact = false, description = 'Twenty minutes, no cost, no pitch. If we are not the right fit, we will say so.' }) => {
   return (
     <section className={`bg-[#0F1820] ${compact ? 'py-14 md:py-20' : 'py-20 md:py-28'}`}>
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
