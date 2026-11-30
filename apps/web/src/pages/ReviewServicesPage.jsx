@@ -12,7 +12,7 @@ import FooterCTA from '../components/FooterCTA.jsx';
 import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from '@/components/ui/accordion';
 import { submitForm } from '@/lib/submitForm.js';
 
-const BOOKING_URL = 'https://fantastical.app/mattlafleur/forest-city-cpa';
+const BOOKING_URL = 'https://cal.com/mattlafleur/20-minute-intro-clarity-call';
 
 const whoThisIsFor = [
   'Business owners whose bank or bonding agent asked for reviewed financial statements',

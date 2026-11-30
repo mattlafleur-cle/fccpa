@@ -9,7 +9,7 @@ import FooterCTA from '../components/FooterCTA.jsx';
 import SectionHeading from '../components/SectionHeading.jsx';
 import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from '@/components/ui/accordion';
 
-const BOOKING_URL = 'https://fantastical.app/mattlafleur/forest-city-cpa';
+const BOOKING_URL = 'https://cal.com/mattlafleur/20-minute-intro-clarity-call';
 
 const whoWeHelp = [
   {

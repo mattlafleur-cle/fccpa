@@ -10,7 +10,7 @@ import Header from '../components/Header.jsx';
 import Footer from '../components/Footer.jsx';
 import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from '@/components/ui/accordion';
 
-const BOOKING_URL = 'https://fantastical.app/mattlafleur/forest-city-cpa';
+const BOOKING_URL = 'https://cal.com/mattlafleur/20-minute-intro-clarity-call';
 const MATT_HEADSHOT = '/images/matt-lafleur-cpa.webp';
 
 const nextSteps = [

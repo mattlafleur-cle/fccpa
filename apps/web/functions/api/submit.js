@@ -10,7 +10,7 @@
 // Optional:
 //   NOTIFY_TO       comma-separated inbox list for notifications (default hello@forestcity.pro)
 
-const BOOKING_URL = 'https://fantastical.app/mattlafleur/forest-city-cpa';
+const BOOKING_URL = 'https://cal.com/mattlafleur/20-minute-intro-clarity-call';
 
 const FORMS = {
   contact: {

@@ -4,7 +4,7 @@ import Header from '../components/Header.jsx';
 import Footer from '../components/Footer.jsx';
 import FooterCTA from '../components/FooterCTA.jsx';
 
-const BOOKING_URL = 'https://fantastical.app/mattlafleur/forest-city-cpa';
+const BOOKING_URL = 'https://cal.com/mattlafleur/20-minute-intro-clarity-call';
 
 const steps = [
   ['01', 'Review entity structure — S-Corp, LLC, Partnership'],

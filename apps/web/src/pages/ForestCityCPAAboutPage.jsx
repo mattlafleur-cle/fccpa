@@ -169,7 +169,7 @@ const ForestCityCPAAboutPage = () => {
                 Meet Matt LaFleur, CPA — an actively licensed Certified Public Accountant in Ohio and California with more than 14 years of accounting and financial leadership experience, and the leader behind Forest City CPA.
               </p>
               <a
-                href="https://fantastical.app/mattlafleur/forest-city-cpa"
+                href="https://cal.com/mattlafleur/20-minute-intro-clarity-call"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-10 py-4 bg-[#477956] text-white font-medium text-lg hover:brightness-110 active:scale-[0.98] transition-all duration-200"
@@ -451,7 +451,7 @@ const ForestCityCPAAboutPage = () => {
                 Work with a CPA you can trust.
               </h2>
               <a
-                href="https://fantastical.app/mattlafleur/forest-city-cpa"
+                href="https://cal.com/mattlafleur/20-minute-intro-clarity-call"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-10 py-4 bg-[#477956] text-white font-medium text-lg hover:brightness-110 active:scale-[0.98] transition-all duration-200"

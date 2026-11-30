@@ -25,7 +25,7 @@ import { FORMS_ENABLED } from '@/lib/siteConfig.js';
 import FormFallback from '@/components/FormFallback.jsx';
 import { trackEvent } from '@/lib/analytics.js';
 
-const BOOKING_URL = 'https://fantastical.app/mattlafleur/forest-city-cpa';
+const BOOKING_URL = 'https://cal.com/mattlafleur/20-minute-intro-clarity-call';
 const MATT_PHOTO =
   '/images/matt-lafleur-cpa.webp';
 

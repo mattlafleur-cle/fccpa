@@ -8,7 +8,7 @@ const Header = ({ transparent = false }) => {
   const [cpaDropdownOpen, setCpaDropdownOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
-  const BOOKING_URL = 'https://fantastical.app/mattlafleur/forest-city-cpa';
+  const BOOKING_URL = 'https://cal.com/mattlafleur/20-minute-intro-clarity-call';
 
   const cpaSubLinks = [
     { name: 'Nonprofit', path: '/cpa/nonprofit' },

@@ -311,7 +311,7 @@ const ForestCityCPANonprofitPage = () => {
                 Outsourced accounting, bookkeeping, financial reporting, and advisory support built for nonprofit organizations, churches, synagogues, and other faith-based organizations — grounded in stewardship, fund and donor reporting, and board-ready information.
               </p>
               <a
-                href="https://fantastical.app/mattlafleur/forest-city-cpa"
+                href="https://cal.com/mattlafleur/20-minute-intro-clarity-call"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-10 py-4 bg-[#477956] text-white font-medium text-lg hover:brightness-110 active:scale-[0.98] transition-all duration-200"
@@ -604,7 +604,7 @@ const ForestCityCPANonprofitPage = () => {
               </h2>
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                 <a
-                  href="https://fantastical.app/mattlafleur/forest-city-cpa"
+                  href="https://cal.com/mattlafleur/20-minute-intro-clarity-call"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-10 py-4 bg-[#477956] text-white font-medium text-lg hover:brightness-110 active:scale-[0.98] transition-all duration-200"

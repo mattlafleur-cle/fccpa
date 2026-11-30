@@ -7,7 +7,7 @@ import { FORMS_ENABLED } from '@/lib/siteConfig.js';
 import FormFallback from '@/components/FormFallback.jsx';
 import { submitForm } from '@/lib/submitForm.js';
 
-const BOOKING_URL = 'https://fantastical.app/mattlafleur/forest-city-cpa';
+const BOOKING_URL = 'https://cal.com/mattlafleur/20-minute-intro-clarity-call';
 
 const steps = [
   { num: '01', text: 'Submit their name below.' },

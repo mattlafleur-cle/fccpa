@@ -4,4 +4,4 @@
 // (see functions/api/submit.js and the repo README).
 export const FORMS_ENABLED = false;
 export const CONTACT_EMAIL = 'hello@forestcity.pro';
-export const BOOKING_URL = 'https://fantastical.app/mattlafleur/forest-city-cpa';
+export const BOOKING_URL = 'https://cal.com/mattlafleur/20-minute-intro-clarity-call';

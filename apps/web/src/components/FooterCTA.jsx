@@ -1,6 +1,6 @@
 import React from 'react';
 
-const BOOKING_URL = 'https://fantastical.app/mattlafleur/forest-city-cpa';
+const BOOKING_URL = 'https://cal.com/mattlafleur/20-minute-intro-clarity-call';
 
 const FooterCTA = ({ compact = false, description = 'Thirty minutes, no cost, no pitch. If we are not the right fit, we will say so.' }) => {
   return (

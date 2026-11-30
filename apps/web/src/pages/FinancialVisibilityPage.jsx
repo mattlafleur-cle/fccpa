@@ -13,7 +13,7 @@ import FooterCTA from '../components/FooterCTA.jsx';
 const HERO_IMG = '/images/cleveland-skyline-dusk.webp';
 const FOREST_IMG = '/images/ohio-forest-dawn.webp';
 const BOARDROOM_IMG = '/images/cleveland-boardroom-night.webp';
-const BOOKING_URL = 'https://fantastical.app/mattlafleur/forest-city-cpa';
+const BOOKING_URL = 'https://cal.com/mattlafleur/20-minute-intro-clarity-call';
 
 const pillars = [
   {
