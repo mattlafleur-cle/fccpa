@@ -9,6 +9,7 @@ Live website for forestcity.pro (Forest City AI, CPA and Consulting), hosted on 
 - **Do not change site copy, claims, prices or credentials** (licenses, RamseyTrusted, referral rewards, service descriptions) without Matt's approval. Do not add promises such as response times.
 - No em dashes in any text written for Matt or the site.
 - Always respond to Matt in as succinct terms as possible.
+- **Every page must work well on phones, tablets and desktop browsers.** Before publishing any change, check the affected pages at about 390px (phone), 768px (tablet) and 1280px (desktop): no sideways scrolling, readable text, tappable buttons and properly sized images. This applies to existing pages too; fix issues found on already published pages (with Matt's approval for visible changes).
 
 ## How the site is built and hosted
 
