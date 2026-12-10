@@ -131,6 +131,16 @@ export const yearEndUpdates = {
       ],
     },
     {
+      title: 'Ohio reminders',
+      audience: 'Ohio residents',
+      paragraphs: [],
+      bullets: [
+        'Starting in 2026, Ohio has a flat 2.75% income tax rate on taxable income above $26,050. If you make Ohio estimated payments, review them in light of the lower rate.',
+        'Contributions to an Ohio 529 plan (CollegeAdvantage) are deductible on your Ohio return, up to $4,000 per beneficiary per year, with any excess carried forward. Contributions must be made by December 31 to count for 2026.',
+        'If you worked from home for an employer located in another city, check whether city income tax was withheld for the right city. You may be due a refund, and some school districts levy their own income tax as well.',
+      ],
+    },
+    {
       title: 'Estate and gift planning',
       audience: 'Families with significant assets',
       paragraphs: [
