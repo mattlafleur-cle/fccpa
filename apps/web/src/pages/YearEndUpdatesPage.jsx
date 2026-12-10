@@ -14,8 +14,8 @@ const IMG = 'https://forestcity.pro/images/cleveland-skyline-dusk.jpg';
 const YearEndUpdatesPage = () => (
   <>
     <Helmet>
-      <title>{TITLE}</title>
-      <meta name="description" content={DESC} />
+      <title>Year End Updates 2026 | Forest City CPA</title>
+      <meta name="description" content="Tax and year-end planning reminders from Forest City CPA before the 2026 tax year closes." />
       <link rel="canonical" href={URL} />
       <meta property="og:title" content={TITLE} />
       <meta property="og:description" content={DESC} />

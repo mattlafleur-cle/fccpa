@@ -43,6 +43,9 @@ const Footer = ({ compact = false, description = 'Financial clarity. Intelligent
                 <Link to="/cpa/review-services" className="block text-white/55 hover:text-white text-sm transition-colors">
                   Statement Reviews
                 </Link>
+                <Link to="/cpa/year-end-updates" className="block text-white/55 hover:text-white text-sm transition-colors">
+                  Year End Updates
+                </Link>
               </div>
               <Link to="/consulting" className="block text-white/70 hover:text-white transition-colors">
                 Forest City Consulting
