@@ -2,3 +2,4 @@
 /tax-strategy-diagnosis /cpa/tax-strategy-diagnosis 301
 /admin / 302
 /admin/* / 302
+/year-end-updates /cpa/year-end-updates 301

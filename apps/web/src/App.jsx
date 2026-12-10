@@ -52,7 +52,8 @@ function App() {
           <Route path="/landing-point-welcome" element={<LandingPointWelcomePage />} />
           <Route path="/faq" element={<FAQPage />} />
           <Route path="/contact" element={<ContactPage />} />
-          <Route path="/year-end-updates" element={<YearEndUpdatesPage />} />
+          <Route path="/cpa/year-end-updates" element={<YearEndUpdatesPage />} />
+          <Route path="/year-end-updates" element={<Navigate to="/cpa/year-end-updates" replace />} />
           
           {/* 404 Catch-all */}
           <Route path="*" element={<NotFoundPage />} />

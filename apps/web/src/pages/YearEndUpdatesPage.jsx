@@ -7,8 +7,8 @@ import FooterCTA from '../components/FooterCTA.jsx';
 import { yearEndUpdates as c } from '@/content/yearEndUpdates.js';
 
 const TITLE = `Year End Updates ${c.taxYear} | Forest City CPA`;
-const DESC = `Year-end tax reminders, key dates and updates for ${c.taxYear} from Forest City CPA, Cleveland, Ohio.`;
-const URL = 'https://forestcity.pro/year-end-updates';
+const DESC = `Tax and year-end planning reminders from Forest City CPA before the ${c.taxYear} tax year closes.`;
+const URL = 'https://forestcity.pro/cpa/year-end-updates';
 const IMG = 'https://forestcity.pro/images/cleveland-skyline-dusk.jpg';
 
 const YearEndUpdatesPage = () => (
@@ -41,7 +41,10 @@ const YearEndUpdatesPage = () => (
           <span className="text-white text-sm font-medium tracking-wide uppercase">Forest City CPA</span>
         </div>
         <h1 className="serif-heading text-4xl md:text-5xl lg:text-6xl text-white mb-4 leading-tight">Year End Updates {c.taxYear}</h1>
-        <p className="text-sm text-white/70">Last updated {c.lastUpdated}</p>
+        <p className="text-lg md:text-xl text-white/85 max-w-2xl mx-auto mb-5 font-light">
+          Tax and year-end planning reminders before the {c.taxYear} tax year closes.
+        </p>
+        <p className="text-sm text-white/70">Matt LaFleur, CPA | Forest City CPA | Last updated {c.lastUpdated}</p>
       </div>
     </section>
 
@@ -110,7 +113,7 @@ const YearEndUpdatesPage = () => (
       </div>
     </main>
 
-    <FooterCTA />
+    <FooterCTA description="Questions about your year-end planning? Start with a 20-minute conversation with Forest City CPA." />
     <Footer />
   </>
 );
