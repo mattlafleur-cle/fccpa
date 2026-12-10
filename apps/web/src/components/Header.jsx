@@ -16,6 +16,7 @@ const Header = ({ transparent = false }) => {
     { name: 'Individual Taxes', path: '/individual-tax-preparation' },
     { name: 'Financial Health', path: '/cpa/financial-health' },
     { name: 'Health Check', path: '/cpa/financial-visibility-check' },
+    { name: 'Year End Updates', path: '/cpa/year-end-updates' },
   ];
 
   const navLinks = [
