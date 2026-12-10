@@ -22,6 +22,7 @@ import LandingPointWelcomePage from './pages/LandingPointWelcomePage.jsx';
 import FAQPage from './pages/FAQPage.jsx';
 import ContactPage from './pages/ContactPage.jsx';
 import NotFoundPage from './pages/NotFoundPage.jsx';
+import YearEndUpdatesPage from './pages/YearEndUpdatesPage.jsx';
 
 
 function App() {
@@ -51,6 +52,7 @@ function App() {
           <Route path="/landing-point-welcome" element={<LandingPointWelcomePage />} />
           <Route path="/faq" element={<FAQPage />} />
           <Route path="/contact" element={<ContactPage />} />
+          <Route path="/year-end-updates" element={<YearEndUpdatesPage />} />
           
           {/* 404 Catch-all */}
           <Route path="*" element={<NotFoundPage />} />
