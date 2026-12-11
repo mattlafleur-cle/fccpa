@@ -81,7 +81,7 @@ const CPATaxPlanningPage = () => {
       <section className="relative flex items-center overflow-hidden pt-28">
         <div className="absolute inset-0 z-0 bg-[#0F1820]">
           <img
-            src="https://images.unsplash.com/photo-1698435378315-3cf2e03473a4"
+            src="/images/cleveland-boardroom-night.webp"
             alt="Financial analysis and business architecture"
             className="w-full h-full object-cover opacity-40 mix-blend-luminosity"
           />

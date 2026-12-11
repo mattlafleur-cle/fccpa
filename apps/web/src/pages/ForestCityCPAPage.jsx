@@ -180,7 +180,7 @@ const ForestCityCPAPage = () => {
       <section className="relative flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0 bg-[#0F1820]">
           <img
-            src="https://images.unsplash.com/photo-1698435378315-3cf2e03473a4"
+            src="/images/cleveland-boardroom-night.webp"
             alt="Financial analysis and business architecture"
             className="w-full h-full object-cover opacity-50 mix-blend-luminosity"
           />
@@ -192,7 +192,7 @@ const ForestCityCPAPage = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="max-w-3xl"
+            className="max-w-3xl mx-auto md:mx-0 text-center md:text-left"
           >
             <div className="inline-flex items-center space-x-2 bg-white/10 px-4 py-2 rounded-full mb-6 backdrop-blur-sm border border-white/20">
               <Calculator className="w-4 h-4 text-[#F2D09F]" />
@@ -204,17 +204,17 @@ const ForestCityCPAPage = () => {
             <h1 className="serif-heading text-5xl md:text-6xl lg:text-7xl text-white mb-6 text-balance leading-tight">
               Absolute financial clarity.
             </h1>
-            <p className="text-xl md:text-2xl text-white/90 mb-10 leading-relaxed font-light max-w-2xl">
+            <p className="text-xl md:text-2xl text-white/90 mb-10 leading-relaxed font-light max-w-2xl mx-auto md:mx-0">
               Forest City CPA helps nonprofits, religious organizations, and business owners in Cleveland, Northeast Ohio, and beyond understand their numbers, strengthen their financial systems, and make better decisions through accounting, tax planning, and ongoing financial guidance.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 mb-8">
+            <div className="flex flex-col sm:flex-row items-center md:items-start sm:justify-center md:justify-start gap-4 mb-8">
               <a href={BOOKING_URL} target="_blank" rel="noreferrer">
                 <span className="px-8 py-4 bg-[#477956] text-white hover:brightness-110 active:scale-[0.98] transition-all duration-200 inline-block font-medium text-lg text-center min-w-[260px]">
                   Book a Clarity Call
                 </span>
               </a>
               <a href="#how-we-work">
-                <span className="px-8 py-4 border-2 border-white text-white hover:bg-white hover:text-[#0F1820] active:scale-[0.98] transition-all duration-200 inline-block font-medium text-lg text-center min-w-[200px]">
+                <span className="px-8 py-4 border-2 border-white text-white hover:bg-white hover:text-[#0F1820] active:scale-[0.98] transition-all duration-200 inline-block font-medium text-lg text-center min-w-[260px] sm:min-w-[200px]">
                   How we work
                 </span>
               </a>
@@ -336,7 +336,7 @@ const ForestCityCPAPage = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col lg:flex-row gap-10 items-center">
             <div className="lg:w-1/2">
-              <h2 className="serif-heading text-4xl md:text-5xl text-[#0F1820] mb-6 text-balance leading-tight">
+              <h2 className="serif-heading text-4xl md:text-5xl text-[#0F1820] mb-6 text-balance leading-tight text-center md:text-left">
                 Trusted guidance for complex environments.
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed mb-6">
@@ -355,17 +355,17 @@ const ForestCityCPAPage = () => {
                   'Specialized experience with nonprofits and religious organizations',
                 ].map((item, i) => (
                   <div key={i} className="flex items-center space-x-3">
-                    <CheckCircle2 className="w-5 h-5 text-[#477956]" />
+                    <CheckCircle2 className="w-5 h-5 shrink-0 text-[#477956]" />
                     <span className="font-medium text-[#0F1820]">{item}</span>
                   </div>
                 ))}
               </div>
             </div>
 
-            <div className="lg:w-1/2 bg-[#0F1820] p-10 lg:p-14 text-white relative overflow-hidden">
+            <div className="lg:w-1/2 bg-[#0F1820] p-10 lg:p-14 text-white relative overflow-hidden text-center md:text-left">
               <div className="absolute top-0 right-0 w-64 h-64 bg-[#477956]/20 rounded-full blur-3xl translate-x-1/3 -translate-y-1/3 pointer-events-none"></div>
               <h3 className="serif-heading text-3xl mb-6">The Forest City Standard</h3>
-              <blockquote className="text-xl leading-relaxed text-white/90 italic mb-8 border-l-2 border-[#F2D09F] pl-6">
+              <blockquote className="text-xl leading-relaxed text-white/90 italic mb-8 border-t-2 pt-6 md:border-t-0 md:pt-0 md:border-l-2 border-[#F2D09F] md:pl-6">
                 "Stewardship of your organization's resources requires more than just balancing the books. It requires understanding the operational reality behind the numbers."
               </blockquote>
               <a href={BOOKING_URL} target="_blank" rel="noreferrer">
@@ -383,7 +383,7 @@ const ForestCityCPAPage = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col lg:flex-row gap-10 items-center">
             <div className="lg:w-1/2">
-              <h2 className="serif-heading text-4xl md:text-5xl text-[#0F1820] mb-6 text-balance leading-tight">
+              <h2 className="serif-heading text-4xl md:text-5xl text-[#0F1820] mb-6 text-balance leading-tight text-center md:text-left">
                 Experienced CPA guidance, with direct access.
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed mb-6">
@@ -401,13 +401,13 @@ const ForestCityCPAPage = () => {
                   'Direct, responsive client access',
                 ].map((item, i) => (
                   <div key={i} className="flex items-center space-x-3">
-                    <CheckCircle2 className="w-5 h-5 text-[#477956]" />
+                    <CheckCircle2 className="w-5 h-5 shrink-0 text-[#477956]" />
                     <span className="font-medium text-[#0F1820]">{item}</span>
                   </div>
                 ))}
               </div>
 
-              <a href="https://www.linkedin.com/in/mattlafleurcleveland/" target="_blank" rel="noreferrer">
+              <a href="https://www.linkedin.com/in/mattlafleurcleveland/" target="_blank" rel="noreferrer" className="block text-center md:text-left">
                 <span className="inline-block px-8 py-4 bg-[#477956] text-white hover:brightness-110 active:scale-[0.98] transition-all duration-200 font-medium text-lg">
                   Meet Matt
                 </span>
