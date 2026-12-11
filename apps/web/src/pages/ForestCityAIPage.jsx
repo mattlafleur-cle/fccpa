@@ -60,7 +60,7 @@ const ForestCityAIPage = () => {
       <section className="relative min-h-[85vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0 bg-[#0F1820]">
           <img
-            src="https://images.unsplash.com/photo-1678995635432-d9e89c7a8fc5"
+            src="/images/cleveland-boardroom-night.webp"
             alt="Abstract technology representation"
             className="w-full h-full object-cover opacity-50 mix-blend-luminosity"
           />

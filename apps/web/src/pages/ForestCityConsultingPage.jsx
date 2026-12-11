@@ -13,25 +13,26 @@ const ForestCityConsultingPage = () => {
       title: "Business Strategy",
       description: "We help leadership teams clarify their vision, identify competitive advantages, and build actionable roadmaps for sustainable growth.",
       icon: Compass,
-      image: "https://images.unsplash.com/photo-1651129521731-6f6ea5ea0caa"
+      image: "/images/cleveland-skyline-dusk.webp"
     },
     {
       title: "Operations Improvement",
       description: "Analyzing and restructuring internal processes to eliminate friction, improve margins, and scale without breaking.",
       icon: RefreshCw,
-      image: "https://images.unsplash.com/photo-1692914274476-0e6920cc80cf"
+      image: "/images/cleveland-boardroom-night.webp"
     },
     {
       title: "Organizational Design",
       description: "Structuring teams, communication pathways, and accountability systems to execute on your strategy effectively.",
       icon: Network,
-      image: "https://images.unsplash.com/photo-1702547403011-a0f439b50aa8"
+      image: "/images/ohio-forest-dawn.webp"
     },
     {
       title: "Leadership Development",
       description: "Equipping management with the frameworks and decision-making tools necessary to lead high-performing teams.",
       icon: Presentation,
-      image: "https://images.unsplash.com/photo-1681949103006-70066fb25dfe"
+      image: "/images/cleveland-boardroom-night.webp",
+      position: "object-right"
     }
   ];
 
@@ -59,7 +60,7 @@ const ForestCityConsultingPage = () => {
       <section className="relative min-h-[85vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0 bg-[#0F1820]">
           <img
-            src="https://images.unsplash.com/photo-1685955011452-2d9cf1cb4081"
+            src="/images/cleveland-skyline-dusk.webp"
             alt="Modern architectural lines representing strategy"
             className="w-full h-full object-cover opacity-50 mix-blend-luminosity"
           />
@@ -106,7 +107,7 @@ const ForestCityConsultingPage = () => {
               <div key={item.title} className={`flex flex-col md:flex-row gap-12 items-center ${i % 2 !== 0 ? 'md:flex-row-reverse' : ''}`}>
                 <div className="w-full md:w-1/2">
                   <div className="aspect-[4/3] bg-[#FAFAFA] border border-border overflow-hidden flex items-center justify-center">
-                    <img src={item.image} alt={item.title} className="w-full h-full object-cover" />
+                    <img src={item.image} alt={item.title} className={`w-full h-full object-cover ${item.position || ''}`} />
                   </div>
                 </div>
                 <div className="w-full md:w-1/2">

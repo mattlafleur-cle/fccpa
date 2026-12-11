@@ -84,7 +84,7 @@ const HomePage = () => {
       {/* Hero Section */}
       <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16 sm:pt-20">
         <div className="absolute inset-0 z-0">
-          <img src="https://images.unsplash.com/photo-1702396341404-159617692947" alt="Cleveland architecture and forest landscape" className="w-full h-full object-cover" />
+          <img src="/images/ohio-forest-dawn.webp" alt="Cleveland architecture and forest landscape" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-b from-[#0F1820]/80 via-[#0F1820]/70 to-[#0F1820]/90"></div>
         </div>
         
@@ -270,7 +270,7 @@ const HomePage = () => {
       {/* Cleveland Heritage Section */}
       <section className="relative py-12 sm:py-16 md:py-20 lg:py-24 overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img src="https://images.unsplash.com/photo-1501683567677-568cfd15361c" alt="Cleveland architecture showcasing the city's industrial heritage" className="w-full h-full object-cover" />
+          <img src="/images/cleveland-skyline-dusk.webp" alt="Cleveland architecture showcasing the city's industrial heritage" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#0F1820]/95 via-[#0F1820]/85 to-[#0F1820]/75"></div>
         </div>
         

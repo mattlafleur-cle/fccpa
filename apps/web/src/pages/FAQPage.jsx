@@ -73,7 +73,7 @@ const FAQPage = () => {
       <section className="relative min-h-[60vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0 bg-[#0F1820]">
           <img
-            src="https://images.unsplash.com/photo-1697638164340-6c5fc558bdf2"
+            src="/images/cleveland-skyline-dusk.webp"
             alt="Abstract architectural lines showing clarity and structure"
             className="w-full h-full object-cover opacity-40 mix-blend-luminosity"
           />
