@@ -192,7 +192,7 @@ const ForestCityCPAPage = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="max-w-3xl mx-auto md:mx-0 text-center md:text-left"
+            className="max-w-4xl mx-auto text-center"
           >
             <div className="inline-flex items-center space-x-2 bg-white/10 px-4 py-2 rounded-full mb-6 backdrop-blur-sm border border-white/20">
               <Calculator className="w-4 h-4 text-[#F2D09F]" />
@@ -204,10 +204,10 @@ const ForestCityCPAPage = () => {
             <h1 className="serif-heading text-5xl md:text-6xl lg:text-7xl text-white mb-6 text-balance leading-tight">
               Absolute financial clarity.
             </h1>
-            <p className="text-xl md:text-2xl text-white/90 mb-10 leading-relaxed font-light max-w-2xl mx-auto md:mx-0">
-              Forest City CPA helps nonprofits, religious organizations, and business owners in Cleveland, Northeast Ohio, and beyond understand their numbers, strengthen their financial systems, and make better decisions through accounting, tax planning, and ongoing financial guidance.
+            <p className="text-xl md:text-2xl text-white/90 mb-10 leading-relaxed font-light max-w-3xl mx-auto">
+              Accounting, tax planning, and financial guidance for nonprofits, religious organizations, and business owners in Cleveland, Northeast Ohio, and beyond.
             </p>
-            <div className="flex flex-col sm:flex-row items-center md:items-start sm:justify-center md:justify-start gap-4 mb-8">
+            <div className="flex flex-col sm:flex-row items-center sm:justify-center gap-4 mb-8">
               <a href={BOOKING_URL} target="_blank" rel="noreferrer">
                 <span className="px-8 py-4 bg-[#477956] text-white hover:brightness-110 active:scale-[0.98] transition-all duration-200 inline-block font-medium text-lg text-center min-w-[260px]">
                   Book a Clarity Call
